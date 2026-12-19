@@ -1,0 +1,16 @@
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.draft     { background: #f3f4f6; color: #6b7280; }
+.sent      { background: #eff6ff; color: #2563eb; }
+.viewed    { background: #f5f3ff; color: #7c3aed; }
+.partial   { background: #fffbeb; color: #d97706; }
+.paid      { background: #ecfdf5; color: #059669; }
+.overdue   { background: #fef2f2; color: #dc2626; }
+.cancelled { background: #f3f4f6; color: #9ca3af; }

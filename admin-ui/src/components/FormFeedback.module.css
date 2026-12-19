@@ -1,0 +1,16 @@
+.fieldError {
+  margin: 6px 0 0;
+  color: #b42318;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.formError {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border: 1px solid #f4b4ad;
+  border-radius: 8px;
+  background: #fff3f1;
+  color: #8f1d14;
+  font-size: 14px;
+}
